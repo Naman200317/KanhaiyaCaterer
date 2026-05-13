@@ -8,7 +8,7 @@ export default function SeoSchema() {
     "image": "https://kanhaiyacaterers.com/logo.jpg",
     "@id": "https://kanhaiyacaterers.com",
     "url": "https://kanhaiyacaterers.com",
-    "telephone": "+919685303601",
+    "telephone": ["+919981636161", "+919993888315", "+919179898819"],
     "priceRange": "₹300 - ₹1000",
     "address": {
       "@type": "PostalAddress",

@@ -13,7 +13,7 @@ export default function WhatsAppButton() {
       </div>
 
       <motion.a
-        href={`https://wa.me/919685303601?text=${encodeURIComponent(
+        href={`https://wa.me/919981636161?text=${encodeURIComponent(
           "Hello Kanhaiya Caterers,\nI want catering service for my event.\n\nEvent Type:\nGuest Count:\nDate:\nLocation:"
         )}`}
         target="_blank"

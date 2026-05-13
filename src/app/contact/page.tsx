@@ -223,11 +223,11 @@ export default function ContactPage() {
               <div className="bg-primary/10 p-3 rounded-full shrink-0">
                 <Phone className="text-primary" size={24} />
               </div>
-              <div>
+              <div className="flex flex-col gap-1">
                 <h3 className="font-heading font-bold text-lg mb-1">Phone Number</h3>
-                <p className="text-muted-foreground">+91 99816 36161</p>
-                <p className="text-muted-foreground">+91 99938 88315</p>
-                <p className="text-muted-foreground">+91 91798 98819</p>
+                <a href="tel:+919981636161" className="text-muted-foreground hover:text-primary transition-colors hover:underline block">+91 99816 36161</a>
+                <a href="tel:+919993888315" className="text-muted-foreground hover:text-primary transition-colors hover:underline block">+91 99938 88315</a>
+                <a href="tel:+919179898819" className="text-muted-foreground hover:text-primary transition-colors hover:underline block">+91 91798 98819</a>
               </div>
             </div>
 

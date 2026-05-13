@@ -347,7 +347,7 @@ export default function AiMenuPlanner() {
                   </Card>
 
                   {/* Actions */}
-                  <div className="flex gap-4">
+                  <div className="flex flex-col sm:flex-row gap-4">
                     <Button 
                       onClick={() => {
                         const rawMessage = `Hello Kanhaiya Caterers, I want to book a menu for my event.\n\n` +
@@ -364,13 +364,13 @@ export default function AiMenuPlanner() {
                           `Please provide a final quote.`;
                         
                         const encodedMessage = encodeURIComponent(rawMessage);
-                        window.open(`https://wa.me/919685303601?text=${encodedMessage}`, "_blank");
+                        window.open(`https://wa.me/919981636161?text=${encodedMessage}`, "_blank");
                       }} 
-                      className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90"
+                      className="flex-1 bg-primary text-primary-foreground hover:bg-primary/90 h-14 text-lg font-bold"
                     >
                       Book on WhatsApp
                     </Button>
-                    <Button variant="outline" onClick={downloadPDF} className="flex-1 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors gap-2">
+                    <Button variant="outline" onClick={downloadPDF} className="flex-1 border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-colors gap-2 h-14 text-lg font-bold">
                       <Download size={18} />
                       Download PDF
                     </Button>

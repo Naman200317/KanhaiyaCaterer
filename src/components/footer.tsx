@@ -74,9 +74,13 @@ export default function Footer() {
                   Kymore, District Katni, Madhya Pradesh – 483880, India
                 </a>
               </li>
-              <li className="flex items-center gap-3">
-                <Phone className="text-primary shrink-0" size={20} />
-                <span className="text-gray-400 text-sm">+91 99816 36161, +91 99938 88315, +91 91798 98819</span>
+              <li className="flex items-start gap-3">
+                <Phone className="text-primary shrink-0 mt-1" size={20} />
+                <div className="flex flex-col gap-1">
+                  <a href="tel:+919981636161" className="text-gray-400 text-sm hover:text-white transition-colors hover:underline">+91 99816 36161</a>
+                  <a href="tel:+919993888315" className="text-gray-400 text-sm hover:text-white transition-colors hover:underline">+91 99938 88315</a>
+                  <a href="tel:+919179898819" className="text-gray-400 text-sm hover:text-white transition-colors hover:underline">+91 91798 98819</a>
+                </div>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-primary shrink-0" size={20} />
